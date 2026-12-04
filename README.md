@@ -18,11 +18,11 @@ Bu proje, dijital görsellerin pikseller ve RGB (0-255) renk değerleri ile nas�
 7. Oluşan `.ppm` dosyasını, tarayıcıdaki çevrimiçi bir PPM görüntüleyiciye yükleyerek veya destekleyen bir görüntüleyici ile açarak görseli inceleyebilirsiniz.
 
 ## python kodunun çalışma mantığı
-kod öncelikle kullanıcıya üç farklı şekil seçeneği sunar ve bunlara numara verir. input kodu ile bu üç şekilden birini seçmesini ister. burada her bir şekil için ayrı if-elif-else koşulları oluşturur. kullanıcının seçeceği şekle göre o şekil için ayrılmış koşul ifadesi çalışır. 
+Kod öncelikle kullanıcıya üç farklı şekil seçeneği sunar ve bunlara numara verir. İnput kodu ile bu üç şekilden birini seçmesini ister. Burada her bir şekil için ayrı if-elif-else koşulları oluşturur. Kullanıcının seçeceği şekle göre o şekil için ayrılmış koşul ifadesi çalışır. 
 
-program, kullanıcıdan öncelikle desenin büyüklüklerini ve `rgb` olarak renk değerlerini alır. daha sonra `ppm` formatında bir dosya oluşturur ve dosyanın içine başlık satrlarını yazar. bu dosyaya iç içe döngüler ve koşullu ifadelerle satır ve sütunlar üzerinden `pikselleri` gezerek istenen büyüklükte ve renkteki şekli yazdırır. 
+Program, kullanıcıdan öncelikle desenin büyüklüklerini ve `rgb` olarak renk değerlerini alır. Daha sonra `ppm` formatında bir dosya oluşturur ve dosyanın içine başlık satrlarını yazar. Bu dosyaya iç içe döngüler ve koşullu ifadelerle satır ve sütunlar üzerinden `pikselleri` gezerek istenen büyüklükte ve renkteki şekli yazdırır. 
 
-kulanıcı istenenler dışında bir sayı girerse ekranda uyarıyla belirtilir.
+Kulanıcı istenenler dışında bir sayı girerse ekranda uyarıyla belirtilir.
 
 
 
