@@ -12,5 +12,3 @@ Bu proje, dijital görsellerin pikseller ve RGB (0-255) renk değerleri ile nas�
 1. Bilgisayarınızda **Python 3** kurulu olduğundan emin olun (ek kütüphane gerekmemektedir).
 2. Projeyi indirin veya GitHub reposunu açın.
 3. Terminal veya komut istemcisini proje klasöründe açıp kodu çalıştırın:
-   ```bash
-   python kodlar/[dosya_adiniz].py
