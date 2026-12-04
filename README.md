@@ -20,7 +20,7 @@ Bu proje, dijital görsellerin pikseller ve RGB (0-255) renk değerleri ile nas�
 ## python kodunun çalışma mantığı
 kod öncelikle kullanıcıya üç farklı şekil seçeneği sunar ve bunlara numara verir. input kodu ile bu üç şekilden birini seçmesini ister. burada her bir şekil için ayrı if-elif-else koşulları oluşturur. kullanıcının seçeceği şekle göre o şekil için ayrılmış koşul ifadesi çalışır. 
 
-program, kullanıcıdan öncelikle desenin büyüklüklerini ve rgb olarak renk değerlerini alır. daha sonra ppm formatında bir dosya oluşturur ve dosyanın içine başlık satrlarını yazar. bu dosyaya iç içe döngüler ve koşullu ifadelerle satır ve sütunlar üzerinden pikselleri gezerek istenen büyüklükte ve renkteki şekli yazdırır. 
+program, kullanıcıdan öncelikle desenin büyüklüklerini ve `rgb` olarak renk değerlerini alır. daha sonra `ppm` formatında bir dosya oluşturur ve dosyanın içine başlık satrlarını yazar. bu dosyaya iç içe döngüler ve koşullu ifadelerle satır ve sütunlar üzerinden `pikselleri` gezerek istenen büyüklükte ve renkteki şekli yazdırır. 
 
 kulanıcı istenenler dışında bir sayı girerse ekranda uyarıyla belirtilir.
 
