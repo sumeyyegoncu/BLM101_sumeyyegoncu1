@@ -40,7 +40,7 @@ if secim == 1:
                 else:
                     f.write(f"{r2} {g2} {b2} ")
             #iç döngü her kırıldığında satır biter. bu yüzden alt satıra geçmeliyiz. 
-            #f.write("\n")
+            f.write("\n")
 
     print(f"'{dosya_adi}' basariyla olusturuldu!")
 
